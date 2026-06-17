@@ -12,13 +12,13 @@ function Menu() {
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                             <li class="nav-item">
-                                <a class="nav-link active" aria-current="page" href="#">Home</a>
+                                <Link class="nav-link active" aria-current="page" to="/Contacto">Contacto</Link>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link" href="#">Link</a>
+                                <Link class="nav-link" to="/Resgistro">Registro</Link>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                                <Link class="nav-link disabled" to="/Inicio" aria-disabled="true">Inicio</Link>
                             </li>
                         </ul>
                         <form class="d-flex" role="search">
